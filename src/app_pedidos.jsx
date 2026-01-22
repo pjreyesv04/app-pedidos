@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Plus, Trash2, BarChart3, Calendar, DollarSign, UtensilsCrossed, LogOut, Eye, EyeOff } from 'lucide-react';
+import { Plus, Trash2, BarChart3, Calendar, UtensilsCrossed, LogOut, Eye, EyeOff } from 'lucide-react';
 
 export default function AppPedidos() {
   // Estado de autenticación
